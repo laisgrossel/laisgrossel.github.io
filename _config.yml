@@ -25,8 +25,8 @@ author:
   avatar           : "bio_photo_3.jpg"
   name             : "Laís A. Grossel"
   bio              : "Evolutionary Biologist"
-  location         : "<a href='https://www.uni-bielefeld.de/fakultaeten/biologie/forschung/arbeitsgruppen/evo_biology/team/'>Bielefeld, Germany</a>"
-  employer         : "Universität Bielefeld, DE"
+  location         : "Bielefeld, Germany"
+  employer         : "<a href='https://www.uni-bielefeld.de/fakultaeten/biologie/forschung/arbeitsgruppen/evo_biology/team/'>Universität Bielefeld, DE</a>"
   email            : "laisgrossel@gmail.com" 
 
   # Academic websites
