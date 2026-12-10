@@ -19,6 +19,7 @@ redirect_from:
 <h2>Education</h2>
 
 <ul>
+  <li><strong>Postdoctoral Researcher</strong> — Universität Bielefeld, Germany. 2027 - present</li>
   <li><strong>Ph.D. in Zoology</strong> — Universidade de São Paulo, Brazil. 2026</li>
   <li><strong>MBA in Data Science and Analytics</strong> — Universidade de São Paulo, Brazil. 2024</li>
   <li><strong>M.Sc. in Zoology</strong> — Universidade Federal do Paraná, Brazil. 2019</li>
