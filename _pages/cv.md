@@ -106,14 +106,24 @@ redirect_from:
 </table>
 <hr>
 
-<h2>Publications</h2>
+<h2>Selected Publications</h2>
 
 <p>See the full list on the <a href="/publications/">Publications</a> page.</p>
 
 <ul>
-  <li>Author, A. A., Author, B. B., &amp; Grossel, L. A. (Year). Title of the paper. <em>Journal Name</em>, vol(issue), pages. <a href="https://doi.org/...">https://doi.org/...</a></li>
-  <li>Author, A. A., Author, B. B., &amp; Grossel, L. A. (Year). Title of the paper. <em>Journal Name</em>, vol(issue), pages. <a href="https://doi.org/...">https://doi.org/...</a></li>
-</ul>
+  <li>Machado G, Buzatto BA, Caetano DS, Flores E, García-Hernández S, Grob O, <b>Grossel LA</b>, Höfer H, Kury AB, Lancheros H, Medrano M, Oyarzún C, Pérez-Schultheiss J, Pinto-da-Rocha R, Robledo-Ospina LE, Sáenz-Mancheno J, Solano-Brenes D, Quesada-Hidalgo R, Triana E &amp; Villarreal O. 2026. One small step for citizens, one giant leap for science: iNaturalist records boost our understanding of the evolution of parental care in a clade of arachnids. <i>Zoological Journal of the Linnean Society</i> 207(2), zlag061.</li>
+
+  <li><b>Grossel LA</b> &amp; Machado G. 2025. Female mate choice in an arachnid with exclusive paternal care: males in good condition have higher mating success, but only if they can advertise it. <i>Behavioral Ecology and Sociobiology</i> 79(35).</li>
+
+  <li><b>Grossel LA*</b>, Werneck RM* &amp; Machado G. 2024. Effects of nest-site availability on male–male competition and the foraging costs of egg attendance in an arachnid with exclusive paternal care. <i>Ethology</i> 130(12), e13511.</li>
+
+  <li>Rodrigues AV*, <b>Grossel LA*</b>, Servino LM* &amp; Diniz-Filho JAF. 2023. Habitat Drives Body Size Evolution in Mustelidae (Mammalia: Carnivora). <i>Evolutionary Biology</i> 50(2), 197-205.</li>
+
+  <li>Soares KDA, Brandão I, Pereira J, Gomyde E, Pessoa-Silva M, Ribeiro G, Zanini F &amp; <b>Grossel LA</b>. 2023. A decade of Zoology Summer Course: impressions and impacts of the first university extension course on Zoology in Brazil. <i>Biota Neotropica</i> 23(2), e20221458.</li>
+
+  <li><b>Grossel LA</b>, Javorouski ML, Moreira N &amp; Monteiro-Filho ELA. 2022. Dominance hierarchy and social network in a captive group of white-lipped peccary males: what happens after the alpha male leaves? <i>Acta Ethologica</i> 25(2), 65-77.</li>
+
+<p><small>* indicates equal contribution.</small></p>
 
 <hr>
 
