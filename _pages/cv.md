@@ -147,26 +147,54 @@ redirect_from:
 <h2>Teaching</h2>
 
 <ul>
-  <li><strong>Course / Teaching Assistant</strong> — Institution, role. Semester Year</li>
-  <li><strong>Course / Teaching Assistant</strong> — Institution, role. Semester Year</li>
+  <li><strong>2025</strong> — Universidade de São Paulo, Undergraduate Course, Evolutionary Processes.</li>
+  <li><strong>2023</strong> — Universidade de São Paulo, Graduate Course, Animal Behavior.</li>
+  <li><strong>2022</strong> — Universidade de São Paulo, Graduate Course, Planning and Data Analysis in Ecology.</li>
+  <li><strong>2018</strong> — Universidade Federal do Paraná, Undergraduate Course, Metazoa IV.</li>
 </ul>
 
 <hr>
 
-<h2>Service during Graduation</h2>
+<h2>Teaching</h2>
 
-<ul>
-  <li><strong>Role / Committee</strong> — Institution / Organization. Year – Year</li>
-  <li><strong>Role / Committee</strong> — Institution / Organization. Year – Year</li>
-</ul>
+<table>
+  <tr>
+    <td style="vertical-align: top;"><strong>2024</strong></td>
+    <td>Organizing Committee of the 12nd Zoology Summer Course, Graduate Program of Zoology, Instituto de Biociências, Universidade de São Paulo, SP, Brazil.</td>
+  </tr>
+  <tr>
+    <td style="vertical-align: top;"><strong>2022</strong></td>
+    <td>Organizing Committee of the 10th Zoology Summer Course, Graduate Program of Zoology, Instituto de Biociências, Universidade de São Paulo, SP, Brazil.</td>
+  </tr>
+  <tr>
+    <td style="vertical-align: top;"></td>
+    <td>Organizing Committee of the weekly seminar EcoEncontros, Graduate Program of Ecology, Instituto de Biociências, Universidade de São Paulo, SP, Brazil.</td>
+  </tr>
+  <tr>
+    <td style="vertical-align: top;"><strong>2021–2023</strong></td>
+    <td>Management Committee for Student Appeals (CAPES - PROEX), Graduate Program of Zoology, Instituto de Biociências, Universidade de São Paulo, SP, Brazil.</td>
+  </tr>
+  <tr>
+    <td style="vertical-align: top;"><strong>2021–2022</strong></td>
+    <td>Graduate student delegate, Graduate Program of Zoology, Instituto de Biociências, Universidade de São Paulo, SP, Brazil.</td>
+  </tr>
+  <tr>
+    <td style="vertical-align: top;"><strong>2019</strong></td>
+    <td>Organizing Committee of the 1st Zoology Winter Course, Graduate Program of Zoology, Universidade Federal do Paraná, PR, Brazil.</td>
+  </tr>
+  <tr>
+    <td style="vertical-align: top;"><strong>2018</strong></td>
+    <td>Organizing Committee of the 4th Zoology Symposium, Graduate Program of Zoology, Universidade Federal do Paraná, PR, Brazil.</td>
+  </tr>
+</table>
 
 <hr>
 
 <h2>Academic Service</h2>
 
 <ul>
-  <li><strong>Reviewer</strong> — Journal Name. Year – present</li>
-  <li><strong>Committee member</strong> — Organization. Year – Year</li>
+  <li><strong>Society Memberships</strong> — Animal Behavior Society, American Arachnological Society, International Society of Arachnology, Society for Open, Reliable and Transparent Ecology and Evolutionary Biology (SORTEE).</li>
+  <li><strong>Committee member</strong> — Latin American Appeals Committee of the Animal Behavior Society, Diversity, Equity and Inclusion (DEI) and Education & Outreach Committees of SORTEE.</li>
 </ul>
 
 <hr>
