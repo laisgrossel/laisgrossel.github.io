@@ -122,6 +122,7 @@ redirect_from:
   <li>Soares KDA, Brandão I, Pereira J, Gomyde E, Pessoa-Silva M, Ribeiro G, Zanini F &amp; <b>Grossel LA</b>. 2023. A decade of Zoology Summer Course: impressions and impacts of the first university extension course on Zoology in Brazil. <i>Biota Neotropica</i> 23(2), e20221458.</li>
 
   <li><b>Grossel LA</b>, Javorouski ML, Moreira N &amp; Monteiro-Filho ELA. 2022. Dominance hierarchy and social network in a captive group of white-lipped peccary males: what happens after the alpha male leaves? <i>Acta Ethologica</i> 25(2), 65-77.</li>
+</ul>
 
 <p><small>* indicates equal contribution.</small></p>
 
