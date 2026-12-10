@@ -10,7 +10,7 @@ redirect_from:
 {% include base_path %}
 
 <p>
-  <a href="/files/CV.pdf" class="btn btn--primary">📄 Baixar CV em PDF</a>
+  <a href="/files/CV.pdf" class="btn btn--primary"> Download CV</a>
   <small style="margin-left: 1rem;">Last updated: October 2026</small>
 </p>
 
