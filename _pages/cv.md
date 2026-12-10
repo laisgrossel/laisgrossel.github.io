@@ -65,7 +65,7 @@ redirect_from:
   </tr>
   <tr>
     <td style="vertical-align: top;"></td>
-    <td>$750, American Research Fund Grant, American Arachnological Society.</td>
+    <td>$750, American Research Fund Grant, American Arachnological Society</td>
   </tr>
    <tr>
     <td style="vertical-align: top;"></td>
@@ -100,7 +100,7 @@ redirect_from:
     <td>$800, Teaching Initiation Scholarship, Coordination for the Improvement of Higher Education Personnel (CAPES - PIBID)</td>
   </tr>
   <tr>
-    <td style="vertical-align: top;"><strong>2020</strong></td>
+    <td style="vertical-align: top;"><strong>2017</strong></td>
     <td>$7,000, M.Sc Scholarship, National Council for Scientific and Technological Development (CNPq)</td>
   </tr>
 </table>
@@ -127,11 +127,18 @@ redirect_from:
 
 <hr>
 
-<h2>Presentations</h2>
+<h2>Selected Presentations</h2>
 
 <ul>
-  <li><strong>Title of the presentation</strong> — Conference talk / Poster, <a href="https://...">Conference Name</a>, City, Country. Year</li>
-  <li><strong>Title of the presentation</strong> — Conference talk / Poster, <a href="https://...">Conference Name</a>, City, Country. Year</li>
+  <li>"One small step for citizens, one giant leap for science: iNaturalist records boost our understanding of the evolution of parental care in a clade of arachnids". Conference talk. Animal Behavior Society Meeting, Cincinnati, OH, United States of America, July 2026.</li>
+  <li>"Evolution of parental care in Opiliones: a response to predation or a path to new habitats?". Conference talk. Animal Behavior Society Meeting, Baltimore, MD, United States of America, July 2025.</li>
+  <li>"Building the Opiliones (Super)Tree of Life: a resource for understanding evolutionary processes". Conference talk. American Arachnological Society, Golden, CO, United States of America, June 2025.</li>
+  <li>"Tales of a Neotropical Arachnid: Mating and Male Parenthood". Invited talk. Pint of Science, Hull, UK, May 2025.</li>
+  <li>"Effects of nest-site availability on male-male competition and costs associated with egg attendance in a resource-defense harvestman". Conference talk. Animal Behavior Society Meeting, Cincinnati, OH, United States of America, July 2026.</li>
+  <li>"Contributions of a Neotropical harvestman to our understanding of the interplay between sexual selection and paternal care". Invited symposium on "Next Generation Opilionologist: investigaciones de punta en el opilionología desarrolladas por jóvenes talentos". (Organizers: Daniel Proud and Abel Pérez González), 7th Latin American Congress of Arachnology, Bogota, Colombia, June 2024.</li>
+  <li>"Territorial males’ mate guarding affects sneaker males’ opportunities in a neotropical harvestmen". Poster. American Arachnological Society, Ithaca, NY, United States of America, June 2023.</li>
+  <li>"Advertisement predicts male success in acquiring new clutches in a Neotropical arachnid with exclusive paternal care". Conference talk. 22nd International Congress of Arachnology, Montevideo, Uruguay, March 2023.</li>
+  <li>"Advertisement predicts male success in acquiring new clutches in a Neotropical arachnid with exclusive paternal care". Conference talk. Animal Behavior Society Meeting, San José, Costa Rica. July 2022.</li>
 </ul>
 
 <hr>
