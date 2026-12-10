@@ -206,7 +206,7 @@ redirect_from:
 
 <ul>
   <li><strong>Society Memberships</strong> — Animal Behavior Society, American Arachnological Society, International Society of Arachnology, Society for Open, Reliable and Transparent Ecology and Evolutionary Biology (SORTEE).</li>
-  <li><strong>Committee member</strong> — Latin American Appeals Committee of the Animal Behavior Society, Diversity, Equity and Inclusion (DEI) and Education & Outreach Committees of SORTEE.</li>
+  <li><strong>Committee member</strong> — Latin American Appeals Committee of the Animal Behavior Society (2026-2029), and Diversity, Equity and Inclusion (DEI) and Education & Outreach Committees of SORTEE (2026-2027).</li>
 </ul>
 
 <hr>
