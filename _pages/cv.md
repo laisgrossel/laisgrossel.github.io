@@ -146,12 +146,24 @@ redirect_from:
 
 <h2>Teaching</h2>
 
-<ul>
-  <li><strong>2025</strong> — Universidade de São Paulo, Undergraduate Course, Evolutionary Processes.</li>
-  <li><strong>2023</strong> — Universidade de São Paulo, Graduate Course, Animal Behavior.</li>
-  <li><strong>2022</strong> — Universidade de São Paulo, Graduate Course, Planning and Data Analysis in Ecology.</li>
-  <li><strong>2018</strong> — Universidade Federal do Paraná, Undergraduate Course, Metazoa IV.</li>
-</ul>
+<table>
+  <tr>
+    <td style="width: 110px; vertical-align: top;"><strong>2025</strong></td>
+    <td>Universidade de São Paulo, Undergraduate Course, Evolutionary Processes.</td>
+  </tr>
+  <tr>
+    <td style="vertical-align: top;"><strong>2023</strong></td>
+    <td>Universidade de São Paulo, Graduate Course, Animal Behavior.</td>
+  </tr>
+  <tr>
+    <td style="vertical-align: top;"><strong>2022</strong></td>
+    <td>Universidade de São Paulo, Graduate Course, Planning and Data Analysis in Ecology.</td>
+  </tr>
+  <tr>
+    <td style="vertical-align: top;"><strong>2018</strong></td>
+    <td>Universidade Federal do Paraná, Undergraduate Course, Metazoa IV.</td>
+  </tr>
+</table>
 
 <hr>
 
@@ -159,7 +171,7 @@ redirect_from:
 
 <table>
   <tr>
-    <td style="vertical-align: top;"><strong>2024</strong></td>
+    <td style="width: 110px; vertical-align: top;"><strong>2024</strong></td>
     <td>Organizing Committee of the 12nd Zoology Summer Course, Graduate Program of Zoology, Instituto de Biociências, Universidade de São Paulo, SP, Brazil.</td>
   </tr>
   <tr>
