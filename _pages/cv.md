@@ -9,56 +9,94 @@ redirect_from:
 
 {% include base_path %}
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+[📄 Baixar CV em PDF](/files/cv.pdf){: .btn .btn--primary}
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+<hr>
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+<h2>Education</h2>
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+<ul>
+  <li><strong>Ph.D. in Zoology</strong> — Universidade de São Paulo, Brazil. 2026</li>
+  <li><strong>MBA in Data Science and Analytics</strong> — Universidade de São Paulo, Brazil. 2024</li>
+  <li><strong>M.Sc. in Zoology</strong> — Universidade Federal do Paraná, Brazil. 2019</li>
+  <li><strong>B.Ed. in Biological Sciences</strong> — Universidade do Contestado, Brazil. 2019</li>
+  <li><strong>B.Sc. in Biological Sciences</strong> — Universidade do Contestado, Brazil. 2016</li>
+</ul>
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+<hr>
+
+<h2>Research Internships</h2>
+
+<table>
+  <tr>
+    <td style="width: 110px; vertical-align: top;"><strong>2024–2025</strong></td>
+    <td>12-months internship at University of Hull, UK. Mentored by Dr. James D. J. Gilbert in phylogenetic comparative analyses.</td>
+  </tr>
+  <tr>
+    <td style="vertical-align: top;"><strong>2023</strong></td>
+    <td>6-months internship at University of Maryland, Baltimore County, USA. Mentored by Dr. Mercedes Burns in parentage analyses based on SNPs.</td>
+  </tr>
+</table>
+
+<hr>
+
+<h2>Fellowships, Grants and Research Support</h2>
+
+<table>
+  <tr>
+    <td style="width: 110px; vertical-align: top;"><strong>2026</strong></td>
+    <td>$1,425, Latin American Travel Award, Animal Behavior Society.</td>
+  </tr>
+  <tr>
+    <td style="vertical-align: top;"><strong>2025</strong></td>
+    <td>$960, Teaching Development Program (PAE), Universidade de São Paulo.</td>
+  </tr>
+</table>
+<hr>
+
+<h2>Publications</h2>
+
+<p>See the full list on the <a href="/publications/">Publications</a> page.</p>
+
+<ul>
+  <li>Author, A. A., Author, B. B., &amp; Grossel, L. A. (Year). Title of the paper. <em>Journal Name</em>, vol(issue), pages. <a href="https://doi.org/...">https://doi.org/...</a></li>
+  <li>Author, A. A., Author, B. B., &amp; Grossel, L. A. (Year). Title of the paper. <em>Journal Name</em>, vol(issue), pages. <a href="https://doi.org/...">https://doi.org/...</a></li>
+</ul>
+
+<hr>
+
+<h2>Presentations</h2>
+
+<ul>
+  <li><strong>Title of the presentation</strong> — Conference talk / Poster, <a href="https://...">Conference Name</a>, City, Country. Year</li>
+  <li><strong>Title of the presentation</strong> — Conference talk / Poster, <a href="https://...">Conference Name</a>, City, Country. Year</li>
+</ul>
+
+<hr>
+
+<h2>Teaching</h2>
+
+<ul>
+  <li><strong>Course / Teaching Assistant</strong> — Institution, role. Semester Year</li>
+  <li><strong>Course / Teaching Assistant</strong> — Institution, role. Semester Year</li>
+</ul>
+
+<hr>
+
+<h2>Service during Graduation</h2>
+
+<ul>
+  <li><strong>Role / Committee</strong> — Institution / Organization. Year – Year</li>
+  <li><strong>Role / Committee</strong> — Institution / Organization. Year – Year</li>
+</ul>
+
+<hr>
+
+<h2>Academic Service</h2>
+
+<ul>
+  <li><strong>Reviewer</strong> — Journal Name. Year – present</li>
+  <li><strong>Committee member</strong> — Organization. Year – Year</li>
+</ul>
+
+<hr>
