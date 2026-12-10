@@ -147,7 +147,7 @@ redirect_from:
 
 <hr>
 
-<h2>Teaching</h2>
+<h2>Teaching Assistanship</h2>
 
 <table>
   <tr>
