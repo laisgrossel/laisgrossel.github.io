@@ -155,7 +155,7 @@ redirect_from:
 
 <hr>
 
-<h2>Teaching</h2>
+<h2>Service during Graduation</h2>
 
 <table>
   <tr>
