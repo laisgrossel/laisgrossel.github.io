@@ -45,11 +45,63 @@ redirect_from:
 <table>
   <tr>
     <td style="width: 110px; vertical-align: top;"><strong>2026</strong></td>
-    <td>$1,425, Latin American Travel Award, Animal Behavior Society.</td>
+    <td>$1,425, Latin American Travel Award, Animal Behavior Society</td>
   </tr>
   <tr>
     <td style="vertical-align: top;"><strong>2025</strong></td>
-    <td>$960, Teaching Development Program (PAE), Universidade de São Paulo.</td>
+    <td>$960, Teaching Development Program (PAE), Universidade de São Paulo</td>
+  </tr>
+  <tr>
+    <td style="vertical-align: top;"></td>
+    <td>$1,400, Latin American Travel Award, Animal Behavior Society</td>
+  </tr>
+  <tr>
+    <td style="vertical-align: top;"></td>
+    <td>$800, Travel Award, American Arachnological Society</td>
+  </tr>
+  <tr>
+    <td style="vertical-align: top;"><strong>2024</strong></td>
+    <td>$600, Conference Travel support, Coordination for the Improvement of Higher Education Personnel (CAPES - PROEX)</td>
+  </tr>
+  <tr>
+    <td style="vertical-align: top;"></td>
+    <td>$750, American Research Fund Grant, American Arachnological Society.</td>
+  </tr>
+   <tr>
+    <td style="vertical-align: top;"></td>
+    <td>$37,000, Ph.D. Internship Fellowship, São Paulo Research Foundation (FAPESP)</td>
+  </tr>
+   <tr>
+    <td style="vertical-align: top;"><strong>2023</strong></td>
+    <td>$13,300, Ph.D. Internship Scholarship, Coordination for the Improvement of Higher Education Personnel - Institutional Program for Internationalization (CAPES - PrInt)</td>
+  </tr>
+   <tr>
+    <td style="vertical-align: top;"><strong>2022</strong></td>
+    <td>$500, Latin American Travel Award, Animal Behavior Society</td>
+  </tr>
+  <tr>
+    <td style="vertical-align: top;"></td>
+    <td>$1500, Conference Travel support, Coordination for the Improvement of Higher Education Personnel (CAPES - PROEX)</td>
+  </tr>
+  <tr>
+    <td style="vertical-align: top;"></td>
+    <td>$24,000, Ph.D. Fellowship, São Paulo Research Foundation (FAPESP)</td>
+  </tr>
+  <tr>
+    <td style="vertical-align: top;"><strong>2021</strong></td>
+    <td>$1060, Research support, Coordination for the Improvement of Higher Education Personnel (CAPES - PROEX)</td>
+  </tr>
+  <tr>
+    <td style="vertical-align: top;"><strong>2020</strong></td>
+    <td>$9,500, Ph.D. Scholarship, Coordination for the Improvement of Higher Education Personnel (CAPES)</td>
+  </tr>
+  <tr>
+    <td style="vertical-align: top;"><strong>2019</strong></td>
+    <td>$800, Teaching Initiation Scholarship, Coordination for the Improvement of Higher Education Personnel (CAPES - PIBID)</td>
+  </tr>
+  <tr>
+    <td style="vertical-align: top;"><strong>2020</strong></td>
+    <td>$7,000, M.Sc Scholarship, National Council for Scientific and Technological Development (CNPq)</td>
   </tr>
 </table>
 <hr>
